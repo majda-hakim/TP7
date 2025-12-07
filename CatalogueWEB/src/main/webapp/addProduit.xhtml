@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+
+<h:head>
+    <title>Ajouter un produit</title>
+</h:head>
+
+<h:body>
+
+    <h2>Ajouter un produit</h2>
+
+    <h:form>
+
+        Nom : <h:inputText value="#{catBean.nom}" /><br/><br/>
+        Prix : <h:inputText value="#{catBean.prix}" /><br/><br/>
+        Quantité : <h:inputText value="#{catBean.quantite}" /><br/><br/>
+
+        <h:commandButton value="Ajouter" action="#{catBean.ajouter}" />
+
+    </h:form>
+
+</h:body>
+</html>
